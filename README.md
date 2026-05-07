@@ -27,6 +27,13 @@ docker compose -f docker-compose.yml up -d
 
 Abrir: `http://localhost:8080`
 
+
+## Parando a Execução do Docker
+```bash
+docker compose -f docker-compose.yml down
+```
+
+
 ## Exemplo de autenticação
 ```bash
 curl -X POST http://localhost:8080/api/auth/login \
