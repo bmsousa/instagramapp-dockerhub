@@ -1,0 +1,9 @@
+services:
+  instagram-app:
+    image: docker.io/bmsousa/instagram-app
+    container_name: instagram-app
+    ports:
+      - "8080:8080"
+    environment:
+      SECRET_KEY: nosecretkey
+    restart: unless-stopped
